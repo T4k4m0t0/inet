@@ -12,8 +12,6 @@ a {text-decoration: none;}
 </head>
 
 
-  
-
 <body topmargin="0" marginheight="0" marginwidth="0" leftmargin="0" bgcolor="#ffffff">
 
   <table border="0" cellpadding="8" cellspacing="8" bgcolor="#fffaf2" width="100%" height="100%">
@@ -215,13 +213,13 @@ XnView MP no puede borrar <b>datos metadatos (exif)</b> XnView Classic si.<br>
 <br>
 
     <a href="http://keepass.info/" target="_blank">
-<b>KeePass 2.58</b> -guarda password</a><br>
-    <a href="https://deac-ams.dl.sourceforge.net/project/keepass/KeePass%202.x/2.58/KeePass-2.58.zip" target="_blank">
-<b>KeePass 2.58</b> -descarga</a><br>
+<b>KeePass 2.62</b> -guarda password</a><br>
+    <a href="https://deac-ams.dl.sourceforge.net/project/keepass/KeePass%202.x/2.62/KeePass-2.62.zip" target="_blank">
+<b>KeePass 2.62</b> -descarga</a><br>
 
 
-    <a href="https://deac-ams.dl.sourceforge.net/project/keepass/Translations%202.x/2.58/KeePass-2.58-Spanish.zip" target="_blank">
-<b>KeePass-2.58-Spanish</b> Español (colocar en carpeta: KeePass-2.58\Languages)<br>
+    <a href="https://deac-ams.dl.sourceforge.net/project/keepass/Translations%202.x/2.62/KeePass-2.62-Spanish.zip" target="_blank">
+<b>KeePass-2.62-Spanish</b> Español (colocar en carpeta: KeePass-2.62\Languages)<br>
        Luego ir a la lengueta "View" -"Change Language" y seleccionar "spanish language"  -reiniciar</a><br>
 <br>
 
@@ -242,6 +240,43 @@ Lengueta "Seguridad" <br>
     <a href="https://www.reddit.com/r/KeePass/comments/1i1b9hs/comment/m76fv8o/" target="_blank">
 <b>KeePass</b> Pregunta sobre rendimiento: Base de datos KDBX3 vs KDBX4, creación de la base de datos en PC vs teléfono móvil<br>
 <br>
+
+    <a href="https://www.reddit.com/r/KeePass/comments/1i1b9hs/comment/m76fv8o/" target="_blank">
+<b>KeePass</b> ¿Qué tan seguro es el método de cifrado que usa Keepass actualmente?<br>
+Especialmente después de que la NSA pidiera a las empresas que actualizaran sus algoritmos de cifrado para la era poscuántica.<br>
+<br>
+
+<b>¿La base de datos? Es simétrica, no corre peligro. Solo se advirtió sobre la asimétrica</b>
+Los algoritmos compatibles son <b>AES, Twofish y ChaCha20</b> Son algoritmos simétricos que usan claves de 256 bits. Son mucho menos vulnerables a los algoritmos cuánticos, y su nivel de seguridad solo se reduce a la mitad cuando haya computadoras cuánticas adecuadas. Aun así, se consideran seguros en la era poscuántica.<br>
+KeePass ya ofrece una gran resistencia a los ataques cuánticos porque usa cifrado simétrico, en lugar de algoritmos de clave pública vulnerables como <b>RSA</b><br>
+<br>
+Su cifrado AES-256 sigue estando aprobado según las directrices poscuánticas de la <b>NSA</b> para datos de alto secreto. Aunque, en teoría, las computadoras cuánticas pueden acelerar los ataques de fuerza bruta mediante el algoritmo de <b>Grover, AES-256</b> conserva un margen de seguridad enorme. Junto con una contraseña maestra sólida y de alta entropía, y la derivación de claves Argon2, descifrar una base de datos de <b>KeePass</b>
+sigue siendo computacionalmente inviable, incluso con las computadoras cuánticas previsibles.<br>
+<br>
+El cifrado AES o Argon2id utilizado solo puede vulnerarse mediante fuerza bruta. Las computadoras cuánticas no hacen que la fuerza bruta sea mucho más rápida (tardan la mitad que las computadoras convencionales). Si una computadora convencional tardaría varios cientos de siglos en vulnerar tu base de datos por fuerza bruta, una cuántica reduciría ese tiempo a más de 100 siglos.<br>
+<br>
+Usa una contraseña larga (de más de 16 caracteres) y segura (que combine distintos tipos de caracteres), y estarás a salvo en el mundo cuántico.<br>
+<br>
+Consulta <b>GRC Password Haystacks.:</b><br>
+https://www.grc.com/haystack.htm<br>
+<br> para ver un ejemplo de los tiempos que toma la fuerza bruta, y supón que un atacante tiene suerte y adivina tu contraseña en el 10 % del tiempo que llevaría hacer una pasada completa.
+<br>
+Por supuesto siempre una contraseña lo bastante larga es más seguro.<br>
+<br>
+El cifrado <b>RSA</b> se usa en pares de claves (claves pública y privada).<br>
+<br>
+<b>KeePass</b> usa otro tipo de cifrado. Usa cifrado simétrico y asimétrico.</a><br>
+<br>
+
+    <a href="https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella" target="_blank">
+<b>Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella</b> La <b>criptografía poscuántica (PQC)</b> son nuevos algoritmos de cifrado y firma digital diseñados para resistir ataques tanto de ordenadores actuales como de futuros ordenadores cuánticos, y que funcionan en los dispositivos de hoy sin necesitar hardware cuántico. A principios de diciembre de 2026, la NSA y ocho grandes tecnológicas (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle) pidieron acelerar la migración tras avisos vinculados a descubrimientos en inteligencia artificial que afectan a sistemas criptográficos actuales.</a><br>
+<br>
+
+    <a href="https://keepass.info/integrity.html" target="_blank">
+<b>KeePass / integridad archivos</b> KeePass puede descargarse desde muchos servidores espejo. Si desea verificar la integridad del archivo descargado, puede calcular su hash (por ejemplo, utilizando alguna de las siguientes herramientas: VisualHash, ReHash o PowerShell Get-FileHash) y comprobar si el hash obtenido coincide con el que se indica a continuación.</a><br>
+<br>
+
+
 
     <a href="https://corderoinformaticos.com/tutoriales/como-organizar-y-almacenar-nuestras-contrasenas/" target="_blank">
 <b>KeePass</b> -manual uso corderoinformaticos.com</a><br>
@@ -359,11 +394,14 @@ Encontrar rápidamente entrada en el registro de Windows</a><br>
 <b>AIDA64 7.00.6700</b> -visor Hard/Soft PC</a><br>
     <a href="https://gist.github.com/bygalacos/d147c5fd8aa296f3d1e240b1dbd04af4" target="_blank">
 <b>AIDA64 7.00.6700</b> License Keys | Last Update -> 07.18.2023</a><br>
+<br>
 
+    <a href="https://www.hwinfo.com/download.php" target="_blank">
+<b>HWiNFO 8.60</b></a><br>
 
     <a href="https://crystalmark.info/en/" target="_blank">
-<b>CrystalDiskInfo 9.8.0</b> -info HD</a><br>
-
+<b>CrystalDiskInfo 9.9.4</b> -info HD</a><br>
+<br>
     <a href="https://crystalmark.info/en/software/crystaldiskmark/" target="_blank">
 <b>CrystalDiskMark 8.0.4c</b> -info SSD</a><br>
 
@@ -379,15 +417,14 @@ Encontrar rápidamente entrada en el registro de Windows</a><br>
 <b>GPU-Z 2.71.0</b> -chequeo GPU</a><br>
     <a href="https://hardzone.es/tutoriales/rendimiento/manual-gpu-z-funciones/" target="_blank">
 <b>GPU-Z 2.71.0</b> -manual español</a><br>
+<br>
     <a href="https://www.cpuid.com/softwares/cpu-z.html" target="_blank">
-<b>CPU-Z 2.19</b> -chequeo CPU -cpuid.com (Oficial)</a><br>
+<b>CPU-Z 3.02</b> -chequeo CPU -cpuid.com (Oficial)</a><br>
     <a href="https://www.techpowerup.com/download/cpu-z/" target="_blank">
-<b>CPU-Z 2.19</b> -chequeo CPU -techpowerup.com</a><br>
-
-
+<b>CPU-Z 3.02</b> -chequeo CPU -techpowerup.com</a><br>
     <a href="https://hardzone.es/tutoriales/rendimiento/manual-cpu-z-funciones/" target="_blank">
-<b>CPU-Z 2.09</b> -manual español</a><br>
-
+<b>CPU-Z 3.02</b> -manual español</a><br>
+<br>
     <a href="http://crystalmark.info/software/CrystalCPUID/index-e.html" target="_blank">
 <b>CrystalCPUID</b> -info CPU</a><br>
     <a href="https://www.pci-z.com/" target="_blank">
@@ -398,8 +435,7 @@ Encontrar rápidamente entrada en el registro de Windows</a><br>
 <b>SIV 5.47</b> -System Information Viewer -descarga Portable</a><br>
     <a href="http://www.alcpu.com/CoreTemp/" target="_blank">
 <b>CoreTemp 1.20</b> -temperatura procesador</a><br>
-    <a href="https://www.hwinfo.com/download.php" target="_blank">
-<b>HWiNFO 8.44</b></a><br>
+
     <a href="https://portableapps.com/apps/utilities/specportable" target="_blank">
 <b>Speccy 1.32 Portable</b> -system information tool </a><br>
 
